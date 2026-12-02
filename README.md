@@ -1,5 +1,7 @@
 # Between Lines
 
+**Live demo:** https://ziadtaham.github.io/qoutes-mindfulness/
+
 A web application that offers a daily pause. It displays carefully selected quotes and provides a quiet space for reflection.
 
 ## Architecture
