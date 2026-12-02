@@ -1,0 +1,5 @@
+:HL["/qoutes-mindfulness/_next/static/chunks/1ejdy925w-q5i.css","style"]
+:HL["/qoutes-mindfulness/_next/static/media/38df7484fe560b25-s.p.34k3f59fehpay.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/qoutes-mindfulness/_next/static/media/5c285b27cdda1fe8-s.p.2_mbdogr7ni8i.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/qoutes-mindfulness/_next/static/media/f5031e7b18bdfbb3-s.p.41cjvd82v1i-1.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"Bg_pea4sWH7iEpjYDlTUk"}
